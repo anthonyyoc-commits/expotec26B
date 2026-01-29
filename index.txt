@@ -1,1 +1,15 @@
-hola mundo
+hola mundo! 
+
+inicializando 
+
+en crear
+
+repositorio
+
+usando GIT
+
+per medio de 
+
+la consola de 
+
+gitbash
